@@ -54,7 +54,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../../assets/fonts/source-sans-3.woff2">
 
-<link rel="stylesheet" href="../../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../../assets/style.css?v=66eed122">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -90,11 +90,11 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/zh/" class="home-link">尤洛吉孔</a>
     <div class="navbar-subtitle">古希腊文献 — 公共领域</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/zh/" class="nav-tab">首页</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/zh/" class="nav-tab nav-tab--desktop">首页</a>
       
       <a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/" class="nav-tab">目录</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">面向 AI 代理</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">面向 AI 代理</a>
       <a href="https://eulogikon.org" class="nav-tab">阅读站点</a>
     </div>
   </div>
@@ -102,7 +102,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="选择语言">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="选择语言 · 中文" hidden>中文</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/catalog/" hreflang="en" lang="en">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/" lang="hi">हिन्दी</a></li>
@@ -115,7 +117,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/" hreflang="el" lang="el">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -124,10 +126,15 @@
     <main id="main">
       <section class="hero">
   <h1>目录</h1>
-  <p class="tagline">按作者、门类、时期或学派浏览语料库。</p>
+  <div class="hero-cta">
+    <a class="btn archive-cta" href="https://eulogikon.github.io/ancient-greek-texts/works/" hreflang="en">全部作品（英文索引）</a>
+    <a class="btn" href="https://eulogikon.org/catalog">在阅读站检索作品</a>
+  </div>
+  <p class="catalog-data-note">档案站与阅读站目前分别更新，收录范围可能有所不同。</p>
 </section>
 
 <section>
+  <p>按作者、门类、时期或学派浏览语料库。 此处的列表和统计仅涵盖选录的作者及其作品。</p>
   <h2>按作者</h2>
   <nav class="alpha-strip" aria-label="按作者">
     
@@ -231,7 +238,7 @@
     
   </nav>
   <p class="section-cta">
-    <a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/authors/">全部作者 A–Z</a>
+    <a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/authors/">精选作者（A–Z）</a>
   </p>
 </section>
 
@@ -632,5 +639,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>

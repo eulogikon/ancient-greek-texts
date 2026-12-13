@@ -61,7 +61,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../assets/fonts/source-sans-3.woff2">
 <meta name="robots" content="index,follow">
-<link rel="stylesheet" href="../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../assets/style.css?v=66eed122">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -110,9 +110,9 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/ru/" class="home-link">Евлогикон</a>
     <div class="navbar-subtitle">Древнегреческие тексты — Общественное достояние</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/ru/" class="nav-tab">Главная</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/ru/" class="nav-tab nav-tab--desktop">Главная</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">Для ИИ-агентов</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">Для ИИ-агентов</a>
       <a href="https://eulogikon.org" class="nav-tab">Сайт для чтения</a>
     </div>
   </div>
@@ -120,7 +120,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="Выбрать язык">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="Выбрать язык · Русский" hidden>Русский</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/sitemap.html" hreflang="en" lang="en">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/sitemap.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/sitemap.html" hreflang="hi" lang="hi">हिन्दी</a></li>
@@ -133,7 +135,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/sitemap.html" hreflang="it" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/sitemap.html" hreflang="el" lang="el">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/sitemap.html" hreflang="tr" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -206,5 +208,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>

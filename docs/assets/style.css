@@ -293,6 +293,7 @@ body {
   margin: 0 auto;
   padding: 8px 20px;
 }
+.language-toggle { display: none; }
 .lang-list {
   list-style: none;
   display: flex;
@@ -673,6 +674,24 @@ table.agent-urls th { background: var(--surface-recessed); }
   min-width: min(11rem, 100%);
   min-height: 2.75rem;
   padding: 11px 22px;
+  text-align: center;
+}
+.hero-cta .archive-cta {
+  color: var(--surface-page);
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  font-weight: 650;
+}
+.hero-cta .archive-cta:hover {
+  color: var(--surface-page);
+  background: var(--accent-ink);
+  border-color: var(--accent-ink);
+}
+.catalog-data-note {
+  max-width: 42rem;
+  margin: 0.65rem auto 1rem;
+  color: var(--text-muted);
+  font-size: 0.95em;
 }
 
 /* ---------- Catalog browse ---------- */
@@ -1005,13 +1024,45 @@ table.agent-urls th { background: var(--surface-recessed); }
   .navbar { padding: 14px 0 12px; }
   .navbar-content { padding: 0 15px; }
   .home-link { font-size: 1.8em; }
-  .navbar-subtitle { font-size: 0.78em; }
+  .navbar-subtitle,
+  .nav-tab--desktop { display: none; }
+  .nav-tabs { margin-top: 4px; }
   .container { padding: 0 15px; }
   .content-wrapper { padding: 20px; }
   .hero h1,
   .author-header h1 { font-size: 1.7em; }
   h2 { font-size: 1.7em; }
   h3 { font-size: 1.25em; }
+  .hero-cta .btn {
+    min-width: min(8rem, 100%);
+    padding: 8px 10px;
+  }
+  .hero-cta .archive-cta { flex-basis: 100%; }
+  .lang-switcher {
+    padding: 2px 15px;
+    text-align: center;
+  }
+  .language-toggle:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55em;
+    min-height: 2.75rem;
+    padding: 0 0.8em;
+    background: none;
+    color: var(--text-primary);
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+  }
+  .language-toggle::after {
+    content: "";
+    width: 0.45em;
+    height: 0.45em;
+    border-right: 1px solid;
+    border-bottom: 1px solid;
+    transform: rotate(45deg) translateY(-0.15em);
+  }
+  .language-toggle:not([hidden])[aria-expanded="false"] + .language-options { display: none; }
   .lang-list { font-size: 0.82em; gap: 1px 2px; }
   .lang-list a { padding: 2px 6px; }
   .browse-card { flex: 0 1 100%; max-width: none; }
@@ -1030,7 +1081,6 @@ table.agent-urls th { background: var(--surface-recessed); }
   .navbar { padding: 12px 0 10px; }
   .navbar-content { padding: 0 10px; }
   .home-link { font-size: 1.6em; }
-  .navbar-subtitle { font-size: 0.72em; }
   .content-wrapper { padding: 16px; }
   h2 { font-size: 1.5em; }
   h3 { font-size: 1.15em; }

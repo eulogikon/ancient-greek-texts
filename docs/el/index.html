@@ -71,7 +71,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../assets/fonts/source-sans-3.woff2">
 
-<link rel="stylesheet" href="../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../assets/style.css?v=66eed122">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -112,11 +112,11 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="home-link">Εὐλογικόν</a>
     <div class="navbar-subtitle">Αρχαία ελληνικά κείμενα — Κοινό κτήμα</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="nav-tab">Αρχική</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="nav-tab nav-tab--desktop">Αρχική</a>
       
       <a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/" class="nav-tab">Κατάλογος</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">Για βοηθούς τεχνητής νοημοσύνης</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">Για βοηθούς τεχνητής νοημοσύνης</a>
       <a href="https://eulogikon.org" class="nav-tab">Ιστότοπος ανάγνωσης</a>
     </div>
   </div>
@@ -124,7 +124,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="Επιλογή γλώσσας">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="Επιλογή γλώσσας · Ελληνικά" hidden>Ελληνικά</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/" hreflang="en" lang="en">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
@@ -137,7 +139,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/" hreflang="it" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/" hreflang="el" lang="el" aria-current="page">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -154,15 +156,15 @@
     <span aria-hidden="true">·</span>
     <span class="stat"><strong>44 εκατομμύρια</strong> λέξεις</span>
   </p>
+  <div class="hero-cta">
+    <a class="btn archive-cta" href="https://eulogikon.github.io/ancient-greek-texts/works/" hreflang="en">Όλα τα έργα (στα αγγλικά)</a>
+    <a class="btn" href="https://eulogikon.org/catalog">Αναζήτηση στον ιστότοπο ανάγνωσης</a>
+    <a class="btn" href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/">Κατάλογος</a>
+    <a class="btn" href="https://github.com/eulogikon/ancient-greek-texts">Αποθετήριο GitHub</a>
+  </div>
+  <p class="catalog-data-note">Προς το παρόν, το αρχείο και ο ιστότοπος ανάγνωσης ενημερώνονται χωριστά, οπότε οι κατάλογοί τους μπορεί να διαφέρουν.</p>
   <p class="badge">Κοινό κτήμα</p>
   <p class="lead">Αυτό είναι το ανοιχτό αποθετήριο δεδομένων του Εὐλογικόν, μιας ψηφιακής βιβλιοθήκης αρχαίας ελληνικής γραμματείας. Η ανάγνωση, η αναζήτηση και η περιήγηση βρίσκονται στο eulogikon.org· το αποθετήριο αυτό είναι το ίδιο το αρχείο, με κάθε κείμενο ως αρχείο προς λήψη. Χωρίς λογαριασμό, χωρίς χρεώσεις, χωρίς τείχη πληρωμής.</p>
-  <div class="hero-cta">
-    <a class="btn" href="https://github.com/eulogikon/ancient-greek-texts">Αποθετήριο GitHub</a>
-    <a class="btn" href="https://eulogikon.org">Διαβάστε διαδικτυακά</a>
-    
-    <a class="btn" href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/">Κατάλογος</a>
-    
-  </div>
 </section>
 
 <section class="get-data">
@@ -199,7 +201,7 @@
 
 <section>
   <h2>Κατάλογος</h2>
-  <p>Περιηγηθείτε στο σώμα κειμένων ανά συγγραφέα, είδος, περίοδο ή σχολή.</p>
+  <p>Οι κατάλογοι και οι αριθμοί τους αφορούν επιλεγμένους συγγραφείς και τα έργα τους. <a href="https://eulogikon.github.io/ancient-greek-texts/works/" hreflang="en">Όλα τα έργα (στα αγγλικά)</a></p>
   <section>
     <h3>Ανά συγγραφέα</h3>
     <nav class="alpha-strip" aria-label="Ανά συγγραφέα">
@@ -304,7 +306,7 @@
       
     </nav>
     <p class="section-cta">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/authors/">Όλοι οι συγγραφείς Α–Ω</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/authors/">Επιλεγμένοι συγγραφείς</a>
     </p>
   </section>
 
@@ -719,5 +721,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>

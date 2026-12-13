@@ -54,7 +54,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../../../assets/fonts/source-sans-3.woff2">
 
-<link rel="stylesheet" href="../../../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../../../assets/style.css?v=66eed122">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -97,11 +97,11 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="home-link">Εὐλογικόν</a>
     <div class="navbar-subtitle">Αρχαία ελληνικά κείμενα — Κοινό κτήμα</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="nav-tab">Αρχική</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/el/" class="nav-tab nav-tab--desktop">Αρχική</a>
       
       <a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/" class="nav-tab">Κατάλογος</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">Για βοηθούς τεχνητής νοημοσύνης</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">Για βοηθούς τεχνητής νοημοσύνης</a>
       <a href="https://eulogikon.org" class="nav-tab">Ιστότοπος ανάγνωσης</a>
     </div>
   </div>
@@ -109,7 +109,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="Επιλογή γλώσσας">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="Επιλογή γλώσσας · Ελληνικά" hidden>Ελληνικά</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/catalog/authors/chrysippus-of-soli-kms.html" hreflang="en" lang="en">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/authors/chrysippus-of-soli-kms.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/" lang="hi">हिन्दी</a></li>
@@ -122,7 +124,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/authors/chrysippus-of-soli-kms.html" hreflang="el" lang="el" aria-current="page">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -345,5 +347,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>

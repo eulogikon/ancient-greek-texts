@@ -54,7 +54,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../../assets/fonts/source-sans-3.woff2">
 
-<link rel="stylesheet" href="../../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../../assets/style.css?v=66eed122">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -97,11 +97,11 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/" class="home-link">Eulogikon</a>
     <div class="navbar-subtitle">Ancient Greek Texts — Public Domain</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/" class="nav-tab">Home</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/" class="nav-tab nav-tab--desktop">Home</a>
       
       <a href="https://eulogikon.github.io/ancient-greek-texts/catalog/" class="nav-tab">Catalog</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">For Agents</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">For Agents</a>
       <a href="https://eulogikon.org" class="nav-tab">Reading site</a>
     </div>
   </div>
@@ -109,7 +109,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="Choose a language">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="Choose a language · English" hidden>English</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/catalog/authors/isocrates-of-athens-ffu.html" hreflang="en" lang="en" aria-current="page">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/authors/isocrates-of-athens-ffu.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/" lang="hi">हिन्दी</a></li>
@@ -122,7 +124,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/authors/isocrates-of-athens-ffu.html" hreflang="el" lang="el">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -870,5 +872,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>

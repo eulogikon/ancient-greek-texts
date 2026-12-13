@@ -54,7 +54,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin
       href="../../../assets/fonts/source-sans-3.woff2">
 
-<link rel="stylesheet" href="../../../assets/style.css?v=f5bf39a5">
+<link rel="stylesheet" href="../../../assets/style.css?v=66eed122">
 
 </head>
 <body>
@@ -69,11 +69,11 @@
     <a href="https://eulogikon.github.io/ancient-greek-texts/es/" class="home-link">Eulogikon</a>
     <div class="navbar-subtitle">Textos griegos antiguos — Dominio público</div>
     <div class="nav-tabs">
-      <a href="https://eulogikon.github.io/ancient-greek-texts/es/" class="nav-tab">Inicio</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/es/" class="nav-tab nav-tab--desktop">Inicio</a>
       
       <a href="https://eulogikon.github.io/ancient-greek-texts/es/catalog/" class="nav-tab">Catálogo</a>
       
-      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab">Para asistentes de IA</a>
+      <a href="https://eulogikon.github.io/ancient-greek-texts/for-agents/" class="nav-tab nav-tab--desktop">Para asistentes de IA</a>
       <a href="https://eulogikon.org" class="nav-tab">Sitio de lectura</a>
     </div>
   </div>
@@ -81,7 +81,9 @@
 
 <div class="lang-bar">
   <nav class="lang-switcher" aria-label="Elegir idioma">
-    <ul class="lang-list">
+    <button type="button" class="language-toggle" aria-controls="site-languages" aria-expanded="false"
+            aria-label="Elegir idioma · Español" hidden>Español</button>
+    <div class="language-options" id="site-languages"><ul class="lang-list">
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/catalog/domains/poetry.html" hreflang="en" lang="en">English</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/zh/catalog/domains/poetry.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/hi/" lang="hi">हिन्दी</a></li>
@@ -94,7 +96,7 @@
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/it/" lang="it">Italiano</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/el/catalog/domains/poetry.html" hreflang="el" lang="el">Ελληνικά</a></li>
       <li><a href="https://eulogikon.github.io/ancient-greek-texts/tr/" lang="tr">Türkçe</a></li>
-    </ul>
+    </ul></div>
   </nav>
 </div>
 
@@ -109,6 +111,7 @@
     <span aria-hidden="true">·</span>
     <span><strong>10</strong> obras</span>
   </p>
+  <p>Estas listas y sus cifras corresponden a una selección de autores y sus obras. <a href="https://eulogikon.github.io/ancient-greek-texts/works/" hreflang="en">Todas las obras (en inglés)</a></p>
   
   <p class="taxonomy-blurb">Poesía lírica, elegíaca e himnódica al margen de la epopeya y el drama: monodia, coro y panegírico imperial.</p>
   
@@ -185,5 +188,20 @@
             if (!document.documentElement.getAttribute('data-theme')) updateThemeToggle();
         });
     </script>
+<script>
+(() => {
+  const toggle = document.querySelector('.language-toggle');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  toggle.parentElement.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && toggle.getClientRects().length) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+  toggle.hidden = false;
+})();
+</script>
 </body>
 </html>
