@@ -4,8 +4,8 @@
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "counts": {
     "authors": 1358,
-    "works": 4060,
-    "greek_words": 44071889,
+    "works": 4061,
+    "greek_words": 44071911,
     "domain_pdfs": 19,
     "affiliation_pdfs": 25
   },
@@ -39359,7 +39359,7 @@
       "domain": "Poetry",
       "format": "Verse",
       "affiliation": null,
-      "works_count": 33,
+      "works_count": 34,
       "files": {
         "pdf": "en/hymnic-collection-anon-upu.en.pdf",
         "md": "en/hymnic-collection-anon-upu.en.md",
@@ -39415,9 +39415,21 @@
           }
         },
         {
+          "eul_wid": "upu-bh",
+          "work_display_string": "homeric-hymns-hymn-13-demeter",
+          "title_english": "Homeric Hymn 13 to Demeter",
+          "title_greek": "Εἰς Δημήτραν",
+          "passages": 3,
+          "files": {
+            "pdf": "grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.pdf",
+            "md": "grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.md",
+            "txt": "grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.txt"
+          }
+        },
+        {
           "eul_wid": "upu-ab",
           "work_display_string": "hymnic-anon-mother-gods",
-          "title_english": "Hymn 14 Mothe f Gods",
+          "title_english": "Hymn 14 To the Mother of the Gods",
           "title_greek": "Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν",
           "passages": 1,
           "files": {

@@ -1,5 +1,5 @@
 ---
-title: Hymn 14 Mothe f Gods
+title: Hymn 14 To the Mother of the Gods
 title_greek: Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν
 author: Hymnic Collection  Anonymous
 eul_wid: upu-ab
@@ -13,7 +13,7 @@ format: Verse
 license: "https://creativecommons.org/publicdomain/mark/1.0/"
 ---
 
-# Hymn 14 Mothe f Gods
+# Hymn 14 To the Mother of the Gods
 
 *Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν*
 

@@ -5,7 +5,7 @@ eul_aid: upu
 canonical: "https://eulogikon.org/authors/hymnic-collection-anon-upu"
 period: Classical
 dialect: Epic (Homeric)
-works_count: 33
+works_count: 34
 license: "https://creativecommons.org/publicdomain/mark/1.0/"
 ---
 
@@ -23,7 +23,8 @@ Anonymous ancient Greek hymns composed over centuries. Thirty-three poems honori
 - [Hymn 10 to Aphrodite](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-aphrodite-10-upu-ag.grc.md) — *Ὕμνος εἰς Ἀφροδίτην* · `upu-ag`
 - [Hymn 11 to Athena](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-athena-upu-ap.grc.md) — *Ὕμνος εἰς Ἀθηνᾶν* · `upu-ap`
 - [Hymn 12 to Hera](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-hymn-12-hera-upu-bc.grc.md) — *Ὕμνος εἰς Ἥραν* · `upu-bc`
-- [Hymn 14 Mothe f Gods](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-mother-gods-upu-ab.grc.md) — *Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν* · `upu-ab`
+- [Homeric Hymn 13 to Demeter](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.md) — *Εἰς Δημήτραν* · `upu-bh`
+- [Hymn 14 To the Mother of the Gods](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-mother-gods-upu-ab.grc.md) — *Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν* · `upu-ab`
 - [Hymn 15 To Heracles](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-hercules-upu-aa.grc.md) — *Ὕμνος εἰς Ἡρακλέα τὸν λέοντα* · `upu-aa`
 - [Hymn 16 To Asclepius](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-asclepius-upu-ah.grc.md) — *Ὕμνος εἰς Ἀσκληπιόν* · `upu-ah`
 - [Hymn 17 To the Dioscuri](https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/hymnic-anon-dioscuri-upu-ad.grc.md) — *Ὕμνος εἰς τοὺς Διοσκούρους* · `upu-ad`

@@ -4,13 +4,13 @@ Complete index of every author and work in this repository. This file is generat
 
 **Do not edit by hand.** Re-run the script to refresh.
 
-> **AI assistants:** start with [`llms.txt`](llms.txt) and the compact indexes [`manifest.authors.json`](manifest.authors.json) and [`manifest.works.min.csv`](manifest.works.min.csv). Do not load this file whole — it lists every author and work (~5,418 entries).
+> **AI assistants:** start with [`llms.txt`](llms.txt) and the compact indexes [`manifest.authors.json`](manifest.authors.json) and [`manifest.works.min.csv`](manifest.works.min.csv). Do not load this file whole — it lists every author and work (~5,419 entries).
 
 ## Counts
 
 - Authors: **1358**
-- Works: **4060**
-- Greek words (whitespace tokens across `grc/*.grc.txt`): **44,071,889**
+- Works: **4061**
+- Greek words (whitespace tokens across `grc/*.grc.txt`): **44,071,911**
 - Domains (PDF compilations): **19**
 - Affiliations (PDF compilations): **25**
 
@@ -1227,7 +1227,7 @@ Each author has three files in `en/` (`.pdf`, `.md`, `.txt`); each work has thre
 - **Hipponax of Ephesus** (Ἱππῶναξ ὁ Ἐφέσιος) — `hipponax-of-ephesus` [`bek`] · 1 works · [author page](en/hipponax-of-ephesus-bek.en.md)
 - **Hymn of the Curetes Anonymous** (Ἄνυμος Κουρητῶν ὕμνος) — `hymn-of-the-curetes-anon` [`aku`] · 1 works · [author page](en/hymn-of-the-curetes-anon-aku.en.md)
 - **Hymn to the Idaean Dactyls Anonymous** (Ἄνυμος ὕμνος εἰς τοὺς Ἰδαίους Δακτύλους) — `hymn-to-idaean-dactyls-anon` [`rgw`] · 1 works · [author page](en/hymn-to-idaean-dactyls-anon-rgw.en.md)
-- **Hymnic Collection Anonymous** (Ὁμηρικοὶ Ὕμνοι) — `hymnic-collection-anon` [`upu`] · 33 works · [author page](en/hymnic-collection-anon-upu.en.md)
+- **Hymnic Collection Anonymous** (Ὁμηρικοὶ Ὕμνοι) — `hymnic-collection-anon` [`upu`] · 34 works · [author page](en/hymnic-collection-anon-upu.en.md)
 - **Iambic Fragments Anonymous** (Ἰαμβικὰ Ἀδέσποτα) — `iambic-fragments-anon` [`ajq`] · 1 works · [author page](en/iambic-fragments-anon-ajq.en.md)
 - **Iambic Work Anonymous** (Ἰαμβικὰ Ἀδέσποτα) — `iambic-work-anon` [`lmm`] · 2 works · [author page](en/iambic-work-anon-lmm.en.md)
 - **Ibycus of Rhegium** (Ἴβυκος ὁ Ῥηγῖνος) — `ibycus-of-rhegium` [`asw`] · 2 works · [author page](en/ibycus-of-rhegium-asw.en.md)
@@ -2342,7 +2342,7 @@ Each author has three files in `en/` (`.pdf`, `.md`, `.txt`); each work has thre
 - Horapollo the Grammarian (`horapollo-the-grammarian`) · 2 works
 - Hymn of the Curetes Anonymous (`hymn-of-the-curetes-anon`) · 1 works
 - Hymn to the Idaean Dactyls Anonymous (`hymn-to-idaean-dactyls-anon`) · 1 works
-- Hymnic Collection Anonymous (`hymnic-collection-anon`) · 33 works
+- Hymnic Collection Anonymous (`hymnic-collection-anon`) · 34 works
 - Hypereides the Orator (`hypereides-the-orator`) · 7 works
 - Hypermenes the Historian (`hypermenes-the-historian`) · 1 works
 - Hyperochus of Cumae (`hyperochus-of-cumae`) · 1 works
@@ -8630,7 +8630,8 @@ Author files: [pdf](en/hymnic-collection-anon-upu.en.pdf) · [md](en/hymnic-coll
 - **Hymn 10 to Aphrodite** (Ὕμνος εἰς Ἀφροδίτην) [`upu-ag`] — [pdf](grc/hymnic-anon-aphrodite-10-upu-ag.grc.pdf) · [md](grc/hymnic-anon-aphrodite-10-upu-ag.grc.md) · [txt](grc/hymnic-anon-aphrodite-10-upu-ag.grc.txt)
 - **Hymn 11 to Athena** (Ὕμνος εἰς Ἀθηνᾶν) [`upu-ap`] — [pdf](grc/hymnic-anon-athena-upu-ap.grc.pdf) · [md](grc/hymnic-anon-athena-upu-ap.grc.md) · [txt](grc/hymnic-anon-athena-upu-ap.grc.txt)
 - **Hymn 12 to Hera** (Ὕμνος εἰς Ἥραν) [`upu-bc`] — [pdf](grc/hymnic-anon-hymn-12-hera-upu-bc.grc.pdf) · [md](grc/hymnic-anon-hymn-12-hera-upu-bc.grc.md) · [txt](grc/hymnic-anon-hymn-12-hera-upu-bc.grc.txt)
-- **Hymn 14 Mothe f Gods** (Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν) [`upu-ab`] — [pdf](grc/hymnic-anon-mother-gods-upu-ab.grc.pdf) · [md](grc/hymnic-anon-mother-gods-upu-ab.grc.md) · [txt](grc/hymnic-anon-mother-gods-upu-ab.grc.txt)
+- **Homeric Hymn 13 to Demeter** (Εἰς Δημήτραν) [`upu-bh`] — [pdf](grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.pdf) · [md](grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.md) · [txt](grc/homeric-hymns-hymn-13-demeter-upu-bh.grc.txt)
+- **Hymn 14 To the Mother of the Gods** (Ὕμνος εἰς τὴν Μητέρα τῶν Θεῶν) [`upu-ab`] — [pdf](grc/hymnic-anon-mother-gods-upu-ab.grc.pdf) · [md](grc/hymnic-anon-mother-gods-upu-ab.grc.md) · [txt](grc/hymnic-anon-mother-gods-upu-ab.grc.txt)
 - **Hymn 15 To Heracles** (Ὕμνος εἰς Ἡρακλέα τὸν λέοντα) [`upu-aa`] — [pdf](grc/hymnic-anon-hercules-upu-aa.grc.pdf) · [md](grc/hymnic-anon-hercules-upu-aa.grc.md) · [txt](grc/hymnic-anon-hercules-upu-aa.grc.txt)
 - **Hymn 16 To Asclepius** (Ὕμνος εἰς Ἀσκληπιόν) [`upu-ah`] — [pdf](grc/hymnic-anon-asclepius-upu-ah.grc.pdf) · [md](grc/hymnic-anon-asclepius-upu-ah.grc.md) · [txt](grc/hymnic-anon-asclepius-upu-ah.grc.txt)
 - **Hymn 17 To the Dioscuri** (Ὕμνος εἰς τοὺς Διοσκούρους) [`upu-ad`] — [pdf](grc/hymnic-anon-dioscuri-upu-ad.grc.pdf) · [md](grc/hymnic-anon-dioscuri-upu-ad.grc.md) · [txt](grc/hymnic-anon-dioscuri-upu-ad.grc.txt)
